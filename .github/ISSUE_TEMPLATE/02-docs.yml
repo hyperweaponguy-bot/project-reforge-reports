@@ -1,0 +1,28 @@
+name: Documentation report / ドキュメントの報告
+description: Point out an error, unclear example or broken link. / 誤記、分かりにくい例、リンク切れなど
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue.** Remove private data. [Report security concerns privately](https://github.com/hyperweaponguy-bot/project-reforge-reports/security/advisories/new).
+
+        **この報告は公開されます。** 非公開情報は記載せず、[脆弱性は非公開で報告](https://github.com/hyperweaponguy-bot/project-reforge-reports/security/advisories/new)してください。
+  - type: input
+    id: location
+    attributes:
+      label: Crate and page / クレート名と該当ページ
+      description: Include a link to the page or give the crate, version and section. / ページのURL、またはクレート名・版・該当箇所を記載してください。
+      placeholder: https://docs.rs/reforge-pg-tid/0.1.0/reforge_pg_tid/
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs clarification or correction? / どこが不明確または誤っていますか？
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change / 改善案

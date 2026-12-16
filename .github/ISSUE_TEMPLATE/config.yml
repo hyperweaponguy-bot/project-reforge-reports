@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability privately / 脆弱性の非公開報告
+    url: https://github.com/hyperweaponguy-bot/project-reforge-reports/security/advisories/new
+    about: Use this private channel for suspected security issues. / 脆弱性の疑いがある場合はこちらをご利用ください。

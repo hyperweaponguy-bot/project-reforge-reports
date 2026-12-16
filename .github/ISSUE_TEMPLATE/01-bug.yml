@@ -1,0 +1,52 @@
+name: Bug or compatibility report / 不具合・互換性の報告
+description: Report a build failure, unexpected result or difference from upstream. / ビルド失敗や原典との違いなど
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** For a suspected vulnerability, use the [private report form](https://github.com/hyperweaponguy-bot/project-reforge-reports/security/advisories/new).
+        Remove secrets and personal data. Small examples with invented data are best.
+
+        **この報告は公開されます。** 脆弱性の疑いがある場合は[非公開フォーム](https://github.com/hyperweaponguy-bot/project-reforge-reports/security/advisories/new)をご利用ください。認証情報や個人情報を含めないでください。
+  - type: input
+    id: crate
+    attributes:
+      label: Crate name / クレート名
+      placeholder: reforge-pg-tid
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Crate version / バージョン
+      description: Check Cargo.lock or cargo tree. / Cargo.lock または cargo tree で確認できます。
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / 再現手順
+      description: Include a small Rust example, sample input or build command. / 最小限のコード、入力例、またはビルドコマンドを記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / 期待した結果
+      description: For compatibility reports, include the original implementation and version if known. / 互換性の報告では、分かれば原典の名称と版も記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result / 実際の結果
+      description: Include only relevant output or error messages. / 関係する出力やエラーのみ記載してください。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Rust version, platform and features / Rust の版・実行環境・機能フラグ
+      placeholder: "rustc 1.100.1, Linux x86_64, default features"
